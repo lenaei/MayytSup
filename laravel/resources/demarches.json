@@ -93,11 +93,11 @@
     "mobilite-dpsu",
     "Avant le départ",
     "Voyage",
-    "Demander l’aide à la mobilité du Département (DPSU)",
-    "Si LADOM refuse de prendre en charge ton billet de rentrée, garde sa réponse. L’Académie de Mayotte signale une aide départementale pour ce cas. Depuis ton espace APRES-BAC, contacte la Direction de l’enseignement supérieur (DES) pour vérifier les conditions de la campagne, les pièces à joindre et la procédure avant de réserver.",
-    "Accéder au portail APRES-BAC de Mayotte",
+    "Prime d’installation pour les 1ers départs de Mayotte",
+    "Si tu quittes Mayotte pour la première fois dans le cadre de tes études supérieures, consulte ton espace APRES-BAC pour vérifier les conditions de la prime d’installation et déposer ta demande. Tu peux y suivre ton dossier auprès de la Direction de l’enseignement supérieur (DES).",
+    "Accéder à APRES-BAC",
     "https://bourses.cd976.fr/",
-    "Consulte le Département pour ton trajet après une réponse de LADOM."
+    "Prépare ta demande de prime pour ton premier départ de Mayotte."
   ],
   [
     "bagages",
@@ -108,16 +108,6 @@
     "Vérifier les documents de voyage sur Service Public",
     "https://www.service-public.gouv.fr/particuliers/vosdroits/F591",
     "Rassemble et coche les pièces à emporter pour le départ."
-  ],
-  [
-    "cles",
-    "À l’arrivée",
-    "Logement",
-    "Récupérer les clés et faire l’état des lieux",
-    "Confirme le rendez-vous de remise des clés et prépare l’attestation d’assurance demandée. Pendant l’état des lieux, relève les défauts avec le bailleur et conserve ton exemplaire signé.",
-    "Information logement · ANIL",
-    "https://www.anil.org/",
-    "Prépare la remise des clés et garde une trace de l’état du logement."
   ],
   [
     "caf",

@@ -1,0 +1,208 @@
+.calendar-page {
+    background: #fbf3e5;
+    color: #2a211a;
+}
+
+.calendar-page > main {
+    width: min(78rem, calc(100% - clamp(26px, 5vw, 64px)));
+}
+
+.calendar-admin {
+    padding-block: clamp(28px, 5vw, 64px);
+}
+
+.calendar-intro {
+    margin: 0 auto clamp(25px, 4vw, 46px);
+    text-align: center;
+}
+
+.calendar-intro h1 {
+    margin: 0;
+    font: 700 clamp(2.2rem, 5.2vw, 4.1rem)/1.05 Georgia, serif;
+    letter-spacing: -.05em;
+    text-wrap: balance;
+}
+
+.calendar-intro h1 i {
+    color: #8d5008;
+}
+
+.calendar-intro p {
+    max-width: 42rem;
+    margin: .75rem auto 0;
+    color: #645447;
+    text-wrap: pretty;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: clamp(15px, 2vw, 24px);
+    align-items: stretch;
+}
+
+.calendar-rule {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    border: 1px solid #e9d4ae;
+    border-radius: 18px;
+    background: #fffdf8;
+    box-shadow: 0 5px 18px #76502112;
+    scroll-margin-top: 5.75rem;
+    overflow-wrap: anywhere;
+}
+
+.calendar-rule:target {
+    border-color: #bd812d;
+    box-shadow: 0 0 0 3px #c9883a2e, 0 5px 18px #76502112;
+}
+
+.calendar-card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 13rem;
+    aspect-ratio: 2 / 1;
+    border-radius: 17px 17px 0 0;
+    border-bottom: 1px solid #ecd7b4;
+    background: #f5e1bc;
+    object-fit: cover;
+    object-position: center 46%;
+}
+
+.calendar-card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    padding: 16px clamp(14px, 1.7vw, 24px) 20px;
+}
+
+.calendar-card-content h2 {
+    margin: 0 0 .9rem;
+    color: #34261c;
+    font: 700 clamp(1.2rem, 2vw, 1.5rem)/1.19 Georgia, serif;
+    letter-spacing: -.025em;
+    text-wrap: pretty;
+}
+
+.calendar-rule-form {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: .75rem;
+}
+
+.calendar-rule-form label {
+    display: grid;
+    min-width: 0;
+    gap: .3rem;
+    color: #503c2b;
+    font-size: .88rem;
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.calendar-rule-form :is(select, input) {
+    min-width: 0;
+    width: 100%;
+    min-height: 44px;
+    padding: .5rem .65rem;
+    border: 1px solid #ac906f;
+    border-radius: 8px;
+    background: #fff;
+    color: #2a211a;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.calendar-rule-form select {
+    cursor: pointer;
+}
+
+.calendar-rule-form :is(select, input)[aria-invalid="true"] {
+    border-color: #9a3929;
+}
+
+.calendar-rule-form:has(option[value="fixed"]:checked) :is(.calendar-opening-field, .calendar-reference-field, .calendar-delay-field),
+.calendar-rule-form:has(option[value="opening"]:checked) :is(.calendar-fixed-field, .calendar-reference-field),
+.calendar-rule-form:has(option[value="completion"]:checked) :is(.calendar-fixed-field, .calendar-opening-field) {
+    display: none;
+}
+
+.calendar-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-top: auto;
+    padding-top: .25rem;
+}
+
+.calendar-actions button {
+    min-height: 44px;
+    padding: .5rem .9rem;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    font: inherit;
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1.25;
+    cursor: pointer;
+}
+
+.calendar-actions .cta {
+    background: #f4ca73;
+    color: #382710;
+}
+
+.calendar-actions .cta:hover {
+    background: #efb94f;
+}
+
+.calendar-actions .calendar-clear {
+    border-color: #ad7164;
+    background: transparent;
+    color: #812e25;
+}
+
+.calendar-actions .calendar-clear:hover {
+    background: #f8e7e1;
+}
+
+.calendar-errors,
+.calendar-status {
+    margin: 0 0 .8rem;
+    border: 1px solid;
+    border-radius: 8px;
+    font-size: .875rem;
+}
+
+.calendar-errors {
+    padding: .55rem .65rem .55rem 1.6rem;
+    border-color: #e5b8ac;
+    background: #f9ebe5;
+    color: #812e25;
+}
+
+.calendar-status {
+    padding: .5rem .65rem;
+    border-color: #cddcc4;
+    background: #edf5e6;
+    color: #34552d;
+    font-weight: 700;
+}
+
+@media (min-width: 680px) {
+    .calendar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1060px) {
+    .calendar-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}

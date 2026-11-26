@@ -1,5 +1,32 @@
 {
-  "conditions": {"title":"Conditions d’utilisation","sections":[["Consulter le guide","MayttSup accompagne les étudiants mahorais dans la préparation de leur départ. Les organismes indiqués sur chaque fiche reçoivent les demandes et décident de l’attribution des aides. Vérifie le calendrier et les conditions de ta campagne auprès d’eux."],["Utiliser son compte","Choisis un pseudo et garde ton mot de passe personnel. Sur un ordinateur partagé, déconnecte-toi après ta visite. Les cases du guide sont conservées dans le navigateur de cet appareil."]]},
-  "confidentialite": {"title":"Confidentialité et cookies","sections":[["Compte étudiant","L’inscription enregistre ton pseudo, une empreinte de ton mot de passe et les dates de création et de mise à jour du compte. Ces informations servent à gérer ton accès au profil."],["Cookies de session","Laravel utilise des cookies techniques pour maintenir ta connexion et protéger les formulaires. La déconnexion invalide la session authentifiée."],["Suivi sur ton appareil","Les démarches terminées et les documents cochés sont mémorisés dans le stockage local du navigateur. Pour effacer ce suivi, supprime les données du site dans les réglages de ton navigateur."],["Tes droits","Tu peux demander l’accès, la rectification ou l’effacement de tes données auprès de l’éditeur et adresser une réclamation à la CNIL. Les coordonnées de l’éditeur, la base juridique et les durées de conservation restent à renseigner avant l’ouverture des inscriptions au public."]]},
-  "mentions-legales": {"title":"Mentions légales","sections":[["Projet","MayttSup est un guide indépendant destiné aux étudiants mahorais."],["Édition et hébergement","Version de développement. L’identité de l’éditeur, le responsable de la publication, les coordonnées de contact et les coordonnées de l’hébergeur restent à renseigner avant la mise en ligne."]]}
+  "conditions": {
+    "title": "Conditions d’utilisation",
+    "show_contact": true,
+    "sections": [
+      ["Utiliser le guide", "MayttSup t’aide à préparer tes études en métropole depuis Mayotte. Les liens des fiches mènent aux organismes qui traitent les dossiers et décident de l’attribution des aides. Consulte leurs sites pour vérifier les pièces, les conditions et les dates de ta campagne."],
+      ["Créer et utiliser un compte", "Ton compte est personnel. À l’inscription, tu renseignes un pseudo, une adresse e-mail et un mot de passe, puis tu acceptes les conditions d’utilisation. Ton adresse e-mail sert à te connecter et à recevoir un lien si tu oublies ton mot de passe."],
+      ["Suivre tes démarches", "Le suivi te permet de changer le statut de tes démarches et de cocher ta liste de documents. Les échéances affichées sont des repères pour t’organiser. Les demandes et leurs justificatifs sont transmis directement aux organismes concernés."],
+      ["Gérer ton compte", "Tu peux modifier ton pseudo ou ton mot de passe, ou effacer ton compte et son suivi depuis Mon profil."],
+      ["Tchat avec l’équipe", "Sans abonnement, ton compte peut envoyer un message à l’assistance et lire sa réponse. Les formules à vie permettent un nombre illimité de messages. Les conversations Suivi complet sont traitées en priorité. Tu peux aussi répondre aux messages privés ouverts par les administrateurs. L’équipe peut limiter l’accès au tchat ou suspendre un compte à des fins de modération."]
+    ]
+  },
+  "confidentialite": {
+    "title": "Confidentialité et cookies",
+    "show_contact": true,
+    "sections": [
+      ["Compte et suivi", "MayttSup conserve ton pseudo, une empreinte de ton mot de passe, les dates de ton compte et la date et la version des conditions acceptées à l’inscription. Les statuts, dates de réalisation et cases cochées servent à retrouver ton suivi et à calculer les échéances. La liste de documents contient l’état des cases à cocher."],
+      ["Ton profil", "Ton adresse e-mail te permet de te connecter et de recevoir, sur demande, un lien de réinitialisation valable 30 minutes. Tu peux modifier cette adresse, ta bannière et ta photo depuis Mon profil. Les administrateurs peuvent consulter ces informations et intervenir sur le compte ou ses images à des fins de modération."],
+      ["Session et cookies", "Les cookies techniques servent à maintenir ta connexion et à protéger les formulaires. La session enregistre des informations techniques, dont l’adresse IP et le type de navigateur. La déconnexion invalide la session authentifiée."],
+      ["Tchat avec l’équipe", "Le membre concerné et l’équipe d’assistance peuvent lire les échanges d’assistance. Le membre concerné et les administrateurs peuvent lire le fil de messages privés ouvert depuis sa fiche. Un administrateur peut effacer le texte d’un message qu’il a envoyé. Le serveur temps réel transmet un signal de mise à jour. Le texte des messages est récupéré depuis MayttSup après connexion."],
+      ["Gestion de tes données", "Depuis Mon profil, tu peux modifier tes informations ou supprimer ton compte, ses images et son suivi. Tu peux utiliser le contact ci-dessous pour exercer tes droits, notamment pour demander l’accès à tes données. Tu peux aussi adresser une réclamation à la CNIL."]
+    ]
+  },
+  "mentions-legales": {
+    "title": "Mentions légales",
+    "show_contact": true,
+    "show_hosting": true,
+    "sections": [
+      ["Projet", "MayttSup est un guide indépendant destiné aux étudiants mahorais."]
+    ]
+  }
 }

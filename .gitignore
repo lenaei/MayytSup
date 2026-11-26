@@ -3,6 +3,9 @@ donnees/
 *.sqlite*
 __pycache__/
 .env
+.env.*
+!.env.example
+/laravel/storage/app/
 vendor/
 node_modules/
 *.log

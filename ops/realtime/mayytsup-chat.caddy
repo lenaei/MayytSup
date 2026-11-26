@@ -1,0 +1,10 @@
+handle_path /mayytsup/* {
+	@relay path /healthz /v1/events /v1/publish
+	handle @relay {
+		reverse_proxy 127.0.0.1:18781
+	}
+
+	handle {
+		respond 404
+	}
+}

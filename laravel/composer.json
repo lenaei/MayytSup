@@ -1,6 +1,10 @@
 {
   "name": "mayttsup/guide-mahorais",
   "type": "project",
+  "config": {
+    "platform": {"php": "8.2.0"},
+    "sort-packages": true
+  },
   "require": {
     "php": "^8.2",
     "laravel/framework": "^12.0"
