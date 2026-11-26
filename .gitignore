@@ -1,0 +1,8 @@
+.DS_Store
+donnees/
+*.sqlite*
+__pycache__/
+.env
+vendor/
+node_modules/
+*.log
