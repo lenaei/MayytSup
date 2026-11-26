@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 480">
+<defs>
+  <radialGradient id="sea"><stop stop-color="#9edacb"/><stop offset="1" stop-color="#cce6d7"/></radialGradient>
+  <linearGradient id="land" x2=".3" y2="1"><stop stop-color="#527f58"/><stop offset="1" stop-color="#254e48"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#db9b30"/><stop offset=".45" stop-color="#f4cd56"/><stop offset="1" stop-color="#fff1a2"/></linearGradient>
+  <path id="island" d="M362 74l20-15 21 15 3 21 16 9 11-12 12 8-1 24 21 14-7 17-24 1-7 15 19 21-4 20 17 7-8 22-18-2-15 16 12 19-10 23-22 3-2 25-15 14 9 17-12 20-18-10-18 13-12-12 12-24-4-19-24-4-13-14 7-17 21 3 9-13-14-12 10-20-18-14-23 4-14-13 12-20 24 7 11-14-6-24-22-1-12-17-21 4-14-12 6-16 21-6 12 7 3-22 15-2 10 15 21-1z"/>
+  <path id="petal" d="M0 0C-13-13-10-36 3-55 15-74 17-94 11-112 31-90 26-69 20-49 9-17 9-3 0 0z" fill="url(#gold)" stroke="#c99a3b" stroke-width="1"/>
+  <g id="bloom"><use xlink:href="#petal"/><use xlink:href="#petal" transform="rotate(57)"/><use xlink:href="#petal" transform="rotate(115)"/><use xlink:href="#petal" transform="rotate(174)"/><use xlink:href="#petal" transform="rotate(231)"/><use xlink:href="#petal" transform="rotate(294)"/><circle r="7" fill="#b8852a"/></g>
+  <g id="leaf"><path d="M0 0Q23-64 101-42Q69 12 0 0" fill="#3e795a"/><path d="M0 0Q50-23 96-40" fill="none" stroke="#95af73" stroke-width="2"/></g>
+</defs>
+<path fill="url(#sea)" d="M0 0h760v480H0z"/>
+<g fill="none" stroke="#faf7d7" stroke-linejoin="round"><use xlink:href="#island" stroke-width="99" opacity=".3"/><use xlink:href="#island" stroke-width="66" opacity=".52"/><use xlink:href="#island" stroke-width="34" opacity=".8"/></g>
+<use xlink:href="#island" fill="url(#land)"/><path d="M478 170l10-9 7 12 12 7-4 12-16-3-8-8z" fill="#4d7758"/>
+<path d="M689-15Q658 69 604 110M632 68q-49-24-91-11M773 382q-106-3-150 109" fill="none" stroke="#476347" stroke-width="7"/>
+<use xlink:href="#leaf" transform="translate(644 51) rotate(179)"/><use xlink:href="#leaf" transform="translate(666 19) rotate(18)"/><use xlink:href="#leaf" transform="translate(670 438) rotate(142) scale(1.2)"/><use xlink:href="#leaf" transform="translate(709 402) rotate(-47) scale(1.3)"/>
+<use xlink:href="#bloom" transform="translate(608 100) rotate(18) scale(.78)"/><use xlink:href="#bloom" transform="translate(540 57) rotate(-15) scale(.45)"/><use xlink:href="#bloom" transform="translate(715 423) rotate(-26) scale(.95)"/>
+</svg>

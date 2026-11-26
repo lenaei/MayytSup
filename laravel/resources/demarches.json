@@ -1,0 +1,142 @@
+[
+  [
+    "dse",
+    "Avant les résultats",
+    "Financement",
+    "Demander ma bourse du Crous avec le DSE",
+    "Dès l’ouverture de la campagne, connecte-toi au Dossier social étudiant (DSE), même si tu attends encore une réponse de Parcoursup. Prépare l’avis fiscal de référence demandé pour ton foyer et un RIB à ton nom pour le versement. Après le dépôt, consulte les demandes de pièces et télécharge ta notification conditionnelle. Ton inscription administrative permet ensuite au Crous de confirmer tes droits.",
+    "Dossier social étudiant",
+    "https://dossier-social.etudiant.gouv.fr/",
+    "Constitue ton dossier social étudiant pour demander une bourse au Crous."
+  ],
+  [
+    "admission",
+    "Avant les résultats",
+    "Formation",
+    "Répondre à ma proposition d’admission",
+    "Dans ton dossier Parcoursup, ouvre la proposition et réponds avant l’heure indiquée. Note ensuite la date limite d’inscription fixée par l’établissement. Si ta formation recrute directement, suis les instructions de son service de scolarité.",
+    "Parcoursup",
+    "https://www.parcoursup.gouv.fr/",
+    "Accepte ta proposition et retrouve les consignes de ta future formation."
+  ],
+  [
+    "crous",
+    "Avant les résultats",
+    "Logement",
+    "Chercher une chambre en résidence Crous",
+    "Indique ton souhait de logement dans ton DSE, puis consulte les offres et le calendrier des tours d’attribution. Si tu reçois une proposition, confirme ta réservation dans le délai indiqué.",
+    "Trouver un logement Crous",
+    "https://trouverunlogement.lescrous.fr/",
+    "Repère les résidences et prépare ta demande de chambre étudiante."
+  ],
+  [
+    "cvec",
+    "Après le bac",
+    "Formation",
+    "Obtenir mon attestation de CVEC",
+    "Vérifie si ta formation est concernée par la contribution de vie étudiante et de campus. Si oui, effectue la démarche de paiement ou d’exonération puis télécharge ton attestation pour l’inscription.",
+    "Portail CVEC",
+    "https://cvec.etudiant.gouv.fr/",
+    "Récupère ton attestation avant ton inscription dans le supérieur."
+  ],
+  [
+    "inscription",
+    "Après le bac",
+    "Formation",
+    "Finaliser mon inscription administrative",
+    "Avec tes résultats du bac, ouvre les consignes de ta formation. Dépose les pièces demandées, dont l’attestation CVEC si elle te concerne. Récupère ton certificat de scolarité et vérifie si tu dois aussi choisir tes cours.",
+    "Consignes Parcoursup",
+    "https://www.parcoursup.gouv.fr/candidater-sur-parcoursup/j-ai-accepte-une-proposition-d-admission-comment-m-inscrire-dans-ma-5457",
+    "Valide ta place et récupère ton certificat de scolarité."
+  ],
+  [
+    "mobilite-parcoursup",
+    "Après le bac",
+    "Financement",
+    "Demander l’aide à la mobilité Parcoursup",
+    "Pour la rentrée 2026, cette aide de 500 € concerne les lycéens boursiers en 2025-2026 qui ont accepté définitivement une formation hors de leur académie de résidence. Repère la mention « Mobilité » sur le vœu accepté. Une fois ton inscription administrative confirmée, dépose ta demande dans MesServices étudiant avant la clôture du 15 janvier 2027. Le Crous examine ton dossier.",
+    "MesServices étudiant · aide à la mobilité Parcoursup",
+    "https://messervices.etudiant.gouv.fr/",
+    "Vérifie ton droit à une aide pour étudier dans une autre académie."
+  ],
+  [
+    "bourse-dpsu",
+    "Après le bac",
+    "Financement",
+    "Demander ma bourse départementale de Mayotte (DPSU)",
+    "Cette demande se fait auprès de la Direction de l’enseignement supérieur (DES) de Mayotte, en plus du DSE si tu demandes aussi la bourse du Crous. Sur le portail APRES-BAC, consulte le règlement de la campagne puis crée ton compte avec ton numéro INE et une adresse e-mail. Renseigne ta scolarité et ton RIB, joins les justificatifs demandés et dépose ton dossier. Tu peux ensuite suivre la décision et les paiements dans ton espace.",
+    "Déposer ma demande sur APRES-BAC",
+    "https://bourses.cd976.fr/",
+    "Dépose ta demande de bourse départementale sur APRES-BAC."
+  ],
+  [
+    "visale",
+    "Avant le départ",
+    "Logement",
+    "Trouver un garant pour mon logement",
+    "Si le bailleur demande un garant, teste ton éligibilité à la garantie Visale. Fais ta demande avant de signer le bail. Une fois le visa obtenu, transmets-le au bailleur pour qu’il finalise la garantie.",
+    "Action Logement · Visale",
+    "https://www.visale.fr/",
+    "Prépare ton dossier de garantie avant de signer ton bail."
+  ],
+  [
+    "ladom",
+    "Avant le départ",
+    "Voyage",
+    "Demander mon billet avec LADOM (Passeport mobilité études)",
+    "Si ta formation est absente ou saturée à Mayotte, vérifie ton éligibilité auprès de LADOM. Prépare les justificatifs indiqués pour ton dossier et attends les consignes de réservation avant d’acheter ton billet.",
+    "LADOM · espace mobilité",
+    "https://mobilite.ladom.fr/",
+    "Prépare la prise en charge de ton trajet entre Mayotte et ton lieu d’études."
+  ],
+  [
+    "mobilite-dpsu",
+    "Avant le départ",
+    "Voyage",
+    "Demander l’aide à la mobilité du Département (DPSU)",
+    "Si LADOM refuse de prendre en charge ton billet de rentrée, garde sa réponse. L’Académie de Mayotte signale une aide départementale pour ce cas. Depuis ton espace APRES-BAC, contacte la Direction de l’enseignement supérieur (DES) pour vérifier les conditions de la campagne, les pièces à joindre et la procédure avant de réserver.",
+    "Accéder au portail APRES-BAC de Mayotte",
+    "https://bourses.cd976.fr/",
+    "Consulte le Département pour ton trajet après une réponse de LADOM."
+  ],
+  [
+    "bagages",
+    "Avant le départ",
+    "Voyage",
+    "Préparer mes documents importants",
+    "Coche les documents prêts pour ton trajet et tes démarches. Vérifie les pièces exigées selon ta nationalité et tes escales. Si tu as un titre de séjour délivré à Mayotte, renseigne-toi auprès de la préfecture sur les formalités pour rejoindre la métropole avant de réserver.",
+    "Vérifier les documents de voyage sur Service Public",
+    "https://www.service-public.gouv.fr/particuliers/vosdroits/F591",
+    "Rassemble et coche les pièces à emporter pour le départ."
+  ],
+  [
+    "cles",
+    "À l’arrivée",
+    "Logement",
+    "Récupérer les clés et faire l’état des lieux",
+    "Confirme le rendez-vous de remise des clés et prépare l’attestation d’assurance demandée. Pendant l’état des lieux, relève les défauts avec le bailleur et conserve ton exemplaire signé.",
+    "Information logement · ANIL",
+    "https://www.anil.org/",
+    "Prépare la remise des clés et garde une trace de l’état du logement."
+  ],
+  [
+    "caf",
+    "À l’arrivée",
+    "Financement",
+    "Demander mon aide au logement",
+    "Une fois installé, fais une simulation sur le site de la Caf. Prépare ton bail, le montant du loyer, les coordonnées du bailleur et ton RIB. Dépose ta demande puis vérifie son avancement dans ton espace personnel.",
+    "Caf · aides et démarches",
+    "https://www.caf.fr/",
+    "Estime ton aide et prépare ta première demande auprès de la Caf."
+  ],
+  [
+    "sante",
+    "À l’arrivée",
+    "Santé",
+    "Mettre à jour mon dossier d’Assurance Maladie",
+    "Consulte la rubrique consacrée aux étudiants venant de Mayotte. Vérifie auprès de ta caisse les démarches liées à ta nouvelle adresse et à ton rattachement. Garde ton attestation de droits accessible.",
+    "Ameli · étudiants ultramarins",
+    "https://www.ameli.fr/assure/droits-demarches/etudes-stages/etudiant/vous-etes-etudiant-ultramarin-et-vous-venez-etudier-dans-l-hexagone",
+    "Organise ton suivi auprès de l’Assurance Maladie en métropole."
+  ]
+]

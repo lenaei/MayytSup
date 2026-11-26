@@ -1,0 +1,17 @@
+MayttSup — application locale
+
+Sur Mac
+1. Décompresse entièrement MayttSup-local.zip dans un dossier personnel.
+2. Avec Python 3.9 ou plus récent installé, ouvre Ouvrir.command. Le navigateur affiche le site. Garde le Terminal ouvert pendant l’utilisation. Si macOS bloque le lanceur, ouvre le dossier dans Terminal et lance python3 app.py.
+3. Choisis Connexion puis Créer un compte. Les cinq champs sont obligatoires. Après l’inscription, Mon suivi s’ouvre.
+4. Pour administrer le site, ouvre Creer-admin.command ou lance python3 app.py --admin dans le même dossier. Saisis un nouvel e-mail. Connecte-toi avec ce compte pour ouvrir Administration.
+5. Arrête le serveur avec Ctrl+C. Relance-le depuis le même dossier pour retrouver les données. Sous Windows avec Python installé, utilise py app.py et py app.py --admin.
+
+Calendrier
+Chaque démarche possède sa propre règle. Date fixe utilise la date saisie. Depuis l’ouverture ajoute le délai à la date d’ouverture. Depuis une réalisation ajoute le délai à la date où cet étudiant a marqué la démarche de référence Terminée. La référence peut être la démarche elle-même. Zéro jour est autorisé. Une donnée manquante donne « Indéterminée ». Remettre une démarche en cours efface sa date de réalisation et recalcule les échéances associées. Les jours sont des jours calendaires, calculés selon la date locale du serveur.
+
+Données
+La base donnees/mayttsup.sqlite3 est créée au démarrage. Elle contient les comptes, les règles et le suivi individuel. Le profil permet la rectification, l’export et la suppression. Les sessions expirent après huit heures. Le site écoute exclusivement sur cet ordinateur. N’envoie pas la base avec une copie du site. Sauvegarde le dossier de données en lieu sûr, serveur arrêté. La base elle-même n’est pas chiffrée. Le suivi anonyme d’une ancienne copie HTML reste dans son navigateur et n’est pas attribué automatiquement à un compte.
+
+Avant une ouverture aux étudiants sur Internet
+Compléter les mentions d’information avec le responsable, ses coordonnées, la base légale et les durées réelles. Définir la purge et la politique de sauvegarde, les personnes habilitées et la gestion des demandes. Prévoir un hébergement HTTPS, des cookies Secure et un serveur adapté au déploiement. Cette version locale n’envoie aucun e-mail et ne vérifie pas la propriété des adresses. Elle ne contient aucun compte ni mot de passe préconfiguré.
