@@ -12,7 +12,7 @@
     <h1 id="pricing-title">Tarifs</h1>
 
     <div class="pricing-grid">
-        @foreach (['0,99 €' => ['Tchat en illimité'], '9,99 €' => ['Tchat en illimité', 'Suivi complet']] as $amount => $benefits)
+        @foreach (['0,99 €' => ['Tchat en illimité'], '4,99 €' => ['Tchat en illimité', 'Suivi complet']] as $amount => $benefits)
             <article class="pricing-card" aria-labelledby="pricing-offer-{{ $loop->iteration }}">
                 <h2 id="pricing-offer-{{ $loop->iteration }}" class="pricing-amount">{{ $amount }}</h2>
                 <ul class="pricing-benefits">
@@ -22,7 +22,7 @@
                 </ul>
                 <p class="pricing-lifetime">Paiement unique · Accès à vie</p>
                 @if ($loop->last)
-                    <p class="pricing-lifetime">Surclassement depuis la formule à 0,99 € pour 9,00 €</p>
+                    <p class="pricing-lifetime">Surclassement depuis la formule à 0,99 € pour 4,00 €</p>
                 @endif
             </article>
         @endforeach

@@ -1,3 +1,13 @@
+body.page-home {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+body.page-home > main {
+    flex: 1;
+}
+
 .page-home {
     position: relative;
     isolation: isolate;

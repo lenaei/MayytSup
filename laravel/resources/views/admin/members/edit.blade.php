@@ -132,7 +132,7 @@
                             <select name="plan" required>
                                 <option value="none" @selected($selectedPlan === 'none')>Aucun abonnement</option>
                                 <option value="basic" @selected($selectedPlan === 'basic')>0,99 € · Tchat en illimité</option>
-                                <option value="plus" @selected($selectedPlan === 'plus')>9,99 € · Suivi complet</option>
+                                <option value="plus" @selected($selectedPlan === 'plus')>4,99 € · Suivi complet</option>
                             </select>
                         </label>
                         <label>Rôle dans le tchat

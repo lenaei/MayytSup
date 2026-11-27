@@ -50,7 +50,7 @@ Le tchat est privé entre le membre et l’équipe. Chaque compte sans formule p
 
 Depuis une fiche dans « Membres », le bouton « Envoyer un message » ouvre un fil privé entre le membre et les administrateurs. Le membre retrouve ce fil dans « Messages privés » et peut y répondre. Un administrateur peut supprimer les messages qu’il a envoyés en privé ou dans l’assistance.
 
-Depuis « Membres », les administrateurs peuvent offrir, changer ou retirer une formule et attribuer le rôle de modérateur. Les tarifs sont des paiements uniques de 0,99 € ou 9,99 €, avec un surclassement de 9,00 €. L’activation se fait manuellement depuis la fiche du membre.
+Depuis « Membres », les administrateurs peuvent offrir, changer ou retirer une formule et attribuer le rôle de modérateur. Les tarifs sont des paiements uniques de 0,99 € ou 4,99 €, avec un surclassement de 4,00 €. L’activation se fait manuellement depuis la fiche du membre.
 
 Activer la fonctionnalité avec `CHAT_ENABLED=true`. En production, renseigner `CHAT_RELAY_URL`, `CHAT_RELAY_SIGNING_KEY` et `CHAT_RELAY_PUBLISH_KEY`, puis reconstruire le cache de configuration. Le relais OVH ne reçoit que des signaux de mise à jour. Les messages restent dans la base MayttSup. La configuration du relais se trouve dans `../ops/realtime`.
 
