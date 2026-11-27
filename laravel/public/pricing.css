@@ -3,7 +3,10 @@
     flex-direction: column;
     min-height: 100vh;
     min-height: 100dvh;
-    background: radial-gradient(ellipse at 50% 0%, #ffe6ab, transparent 58%) #fbf6e9;
+    background-color: #f5f5f5;
+    background-image: radial-gradient(ellipse at 54% 14%, rgba(255, 207, 125, .8), transparent 53%),
+        linear-gradient(130deg, #bc281b 0%, #ea662b 20%, #ef9235 46%, #f2b74c 73%, #f0973a 89%, #eb8231 100%);
+    background-attachment: fixed;
 }
 
 .page-pricing main {

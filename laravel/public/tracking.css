@@ -3,7 +3,10 @@
     flex-direction: column;
     min-height: 100vh;
     min-height: 100svh;
-    background: #fbf6ee;
+    background-color: #f5f5f5;
+    background-image: radial-gradient(ellipse at 54% 14%, rgba(255, 207, 125, .8), transparent 53%),
+        linear-gradient(130deg, #bc281b 0%, #ea662b 20%, #ef9235 46%, #f2b74c 73%, #f0973a 89%, #eb8231 100%);
+    background-attachment: fixed;
     color: #211c17;
 }
 
@@ -22,27 +25,14 @@
     display: grid;
     align-content: center;
     padding: clamp(25px, 3vw, 46px) clamp(15px, 2vw, 32px) clamp(42px, 5vw, 72px);
-    background:
-        radial-gradient(ellipse 28% 32% at 108% -8%, #f6c46980 75%, transparent 75.4%),
-        radial-gradient(ellipse 39% 43% at 115% -8%, #f7d29966 70%, transparent 70.4%),
-        radial-gradient(ellipse 37% 33% at -14% -9%, #f5d39b5c 77%, transparent 77.4%),
-        radial-gradient(ellipse at 49% 23%, #fffdfa, transparent 72%),
-        #faeedb;
+    background-color: #f5f5f5;
+    background-image: radial-gradient(ellipse at 54% 14%, rgba(255, 207, 125, .8), transparent 53%),
+        linear-gradient(130deg, #bc281b 0%, #ea662b 20%, #ef9235 46%, #f2b74c 73%, #f0973a 89%, #eb8231 100%);
+    background-attachment: fixed;
 }
 
 .suivi-page::after {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: auto 0 0;
-    height: clamp(28px, 5vw, 65px);
-    pointer-events: none;
-    background:
-        radial-gradient(ellipse 22% 100% at -6% 114%, #edaa3e8c 96%, transparent 97%),
-        radial-gradient(ellipse 34% 100% at -10% 99%, #f6bf6166 96%, transparent 97%),
-        radial-gradient(ellipse 33% 80% at 110% 113%, #f2b94f70 96%, transparent 97%),
-        radial-gradient(ellipse 42% 72% at 105% 135%, #f6c67775 96%, transparent 97%),
-        radial-gradient(ellipse 35% 75% at 49% 135%, #f7d49665 96%, transparent 97%);
+    content: none;
 }
 
 #suivi-title {
