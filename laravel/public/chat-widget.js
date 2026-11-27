@@ -535,13 +535,21 @@ function mountChat(widget) {
         closeMenu(false);
         moderatorTarget = String(item.id);
         moderatorTrigger = trigger;
-        find('menu-title').textContent = `Modération · ${item.name}`;
         menuActions.replaceChildren(...allowed.map(action => {
             const button = create('button', '', actions[action]);
             button.type = 'button';
             button.dataset.chatAction = action;
             return button;
         }));
+        const ownMessage = admin && showsInbox()
+            ? [...messages.values()].reverse().find(message => message.mine && message.can_delete)
+            : null;
+        if (ownMessage) {
+            const remove = create('button', '', 'Supprimer mon message');
+            remove.type = 'button';
+            remove.dataset.chatDeleteMessage = String(ownMessage.id);
+            menuActions.append(remove);
+        }
         trigger.setAttribute('aria-expanded', 'true');
         menu.hidden = false;
         const container = panel.getBoundingClientRect();
@@ -720,6 +728,11 @@ function mountChat(widget) {
         openMenu(item, row ? row.querySelector('[data-chat-options]') : moderate, event);
     });
     menuActions.addEventListener('click', event => {
+        const remove = event.target.closest('[data-chat-delete-message]');
+        if (remove) {
+            deleteMessage(remove);
+            return;
+        }
         const action = event.target.closest('[data-chat-action]')?.dataset.chatAction;
         if (action) moderateThread(action);
     });
