@@ -71,8 +71,7 @@
                 </button>
             </form>
 
-            <div id="chat-moderation" class="chat-moderation" role="group" aria-labelledby="chat-moderation-title" data-chat-menu hidden>
-                <p id="chat-moderation-title" data-chat-menu-title></p>
+            <div id="chat-moderation" class="chat-moderation" role="group" aria-label="Actions de modération" data-chat-menu hidden>
                 <div data-chat-menu-actions></div>
             </div>
         @else

@@ -486,7 +486,7 @@ function mountChat(widget) {
             scheduleMuteEnd();
             refresh();
         } catch (error) {
-            if (key === draftKey() && !panel.hidden) showFailure(error);
+            if (selectedChannel === channel && !panel.hidden) showFailure(error);
         } finally {
             sending.delete(key);
             renderView();
@@ -495,22 +495,25 @@ function mountChat(widget) {
 
     async function deleteMessage(button) {
         const id = button.dataset.chatDeleteMessage;
-        const item = messages.get(id);
-        if (!admin || !showsInbox() || target === null || !item?.mine || !item.can_delete) return;
+        const member = button.dataset.chatDeleteMember || target;
+        const item = messages.get(id) || threadById.get(String(member))?.last_message;
+        if (!admin || !showsInbox() || member === null || !item?.mine || !item.can_delete) return;
         if (!window.confirm('Supprimer définitivement ce message ?')) return;
-        const key = draftKey();
+        const selectedChannel = channel;
         button.disabled = true;
         try {
-            await request(`${urlForTarget()}/${encodeURIComponent(id)}`, 'DELETE');
-            if (key !== draftKey() || panel.hidden) return;
+            await request(`${urlForTarget(member)}/${encodeURIComponent(id)}`, 'DELETE');
+            if (selectedChannel !== channel || panel.hidden) return;
             revision++;
             messages.delete(id);
-            notice = 'Message supprimé.';
-            renderMessages();
-            renderView();
+            if (target === String(member)) {
+                notice = 'Message supprimé.';
+                renderMessages();
+                renderView();
+            }
             refresh();
         } catch (error) {
-            if (key === draftKey() && !panel.hidden) showFailure(error);
+            if (selectedChannel === channel && !panel.hidden) showFailure(error);
         } finally {
             button.disabled = false;
         }
@@ -543,11 +546,13 @@ function mountChat(widget) {
         }));
         const ownMessage = admin && showsInbox()
             ? [...messages.values()].reverse().find(message => message.mine && message.can_delete)
+                || (item?.last_message?.mine && item.last_message.can_delete ? item.last_message : null)
             : null;
         if (ownMessage) {
             const remove = create('button', '', 'Supprimer mon message');
             remove.type = 'button';
             remove.dataset.chatDeleteMessage = String(ownMessage.id);
+            remove.dataset.chatDeleteMember = String(item.id);
             menuActions.append(remove);
         }
         trigger.setAttribute('aria-expanded', 'true');
