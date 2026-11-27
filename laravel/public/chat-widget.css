@@ -195,22 +195,23 @@
 .chat-message-body {margin: .06rem 0; color: inherit; line-height: 1.4; white-space: pre-wrap}
 .chat-message-meta {margin: 0; color: var(--chat-muted); font-size: .72rem; line-height: 1.2}
 .chat-message-meta strong {font-weight: 700}
+.chat-message-time {display: block; margin: .26rem 0 0; color: var(--chat-muted); font-size: .68rem; line-height: 1.2; text-align: right}
 
 .chat-message .chat-message-delete {
-    display: block;
-    min-height: 44px;
-    margin: .12rem -.3rem -.32rem auto;
-    padding: .2rem .32rem;
-    border: 0;
-    border-radius: 6px;
-    background: transparent;
+    display: flex;
+    min-height: 36px;
+    margin: .3rem 0 -.3rem auto;
+    padding: 0 .7rem;
+    border: 1px solid #d8b8a5;
+    border-radius: 999px;
+    background: rgb(255 255 255 / 45%);
     color: #713c27;
-    font-size: .74rem;
-    text-decoration: underline;
-    text-underline-offset: .15em;
+    font-size: .76rem;
+    font-weight: 600;
+    text-decoration: none;
 }
 
-.chat-message-delete:hover, .chat-message-delete:focus-visible {background: #f5ddd0}
+.chat-message-delete:hover, .chat-message-delete:focus-visible {border-color: #b77d5d; background: #f5ddd0}
 .chat-message-delete:disabled {opacity: .65}
 
 .chat-feedback {

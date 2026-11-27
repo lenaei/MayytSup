@@ -196,23 +196,28 @@ function mountChat(widget) {
         let nextFocus = null;
         for (const item of ordered) {
             const message = create('article', item.mine ? 'chat-message chat-message--mine' : 'chat-message');
+            message.dataset.chatMessageId = String(item.id);
             if (showsInbox() && !item.from_staff) message.dataset.chatMemberMessage = '';
             const meta = create('p', 'chat-message-meta');
             const staffName = channel === 'direct' ? 'Administration MayttSup' : 'Équipe MayttSup';
-            const sender = item.mine ? 'Toi' : item.from_staff ? staffName : conversation?.name || 'Membre';
-            meta.append(create('strong', '', sender));
+            if (!item.mine) {
+                const sender = item.from_staff ? staffName : conversation?.name || 'Membre';
+                meta.append(create('strong', '', sender));
+            }
             const date = displayDate(item.created_at);
             if (date) {
                 const time = create('time', '', date);
                 time.dateTime = item.created_at;
-                meta.append(' · ', time);
+                time.className = 'chat-message-time';
+                message.append(meta, create('p', 'chat-message-body', item.body), time);
+            } else {
+                message.append(meta, create('p', 'chat-message-body', item.body));
             }
-            message.append(meta, create('p', 'chat-message-body', item.body));
             if (admin && item.mine && item.can_delete && showsInbox()) {
                 const button = create('button', 'chat-message-delete', 'Supprimer');
                 button.type = 'button';
                 button.dataset.chatDeleteMessage = String(item.id);
-                button.setAttribute('aria-label', 'Supprimer mon message');
+                button.setAttribute('aria-label', 'Supprimer');
                 message.append(button);
                 if (focusedMessage === button.dataset.chatDeleteMessage) nextFocus = button;
             }
@@ -532,7 +537,7 @@ function mountChat(widget) {
         moderatorTarget = null;
     }
 
-    function openMenu(item, trigger, point) {
+    function openMenu(item, trigger, point, messageContext = null) {
         const allowed = allowedActions(item);
         if (!allowed.length || !trigger) return;
         closeMenu(false);
@@ -545,11 +550,13 @@ function mountChat(widget) {
             return button;
         }));
         const ownMessage = admin && showsInbox()
-            ? [...messages.values()].reverse().find(message => message.mine && message.can_delete)
-                || (item?.last_message?.mine && item.last_message.can_delete ? item.last_message : null)
+            ? messageContext
+                ? (messageContext.mine && messageContext.can_delete ? messageContext : null)
+                : [...messages.values()].reverse().find(message => message.mine && message.can_delete)
+                    || (item?.last_message?.mine && item.last_message.can_delete ? item.last_message : null)
             : null;
         if (ownMessage) {
-            const remove = create('button', '', 'Supprimer mon message');
+            const remove = create('button', '', 'Supprimer');
             remove.type = 'button';
             remove.dataset.chatDeleteMessage = String(ownMessage.id);
             remove.dataset.chatDeleteMember = String(item.id);
@@ -727,10 +734,12 @@ function mountChat(widget) {
     panel.addEventListener('contextmenu', event => {
         if (!staff || channel !== 'support') return;
         const row = event.target.closest('[data-chat-thread]');
+        const messageElement = event.target.closest('[data-chat-message-id]');
         const item = row ? threadById.get(row.dataset.chatThread) : event.target.closest('.chat-header, [data-chat-member-message]') ? conversation : null;
         if (!allowedActions(item).length) return;
         event.preventDefault();
-        openMenu(item, row ? row.querySelector('[data-chat-options]') : moderate, event);
+        openMenu(item, row ? row.querySelector('[data-chat-options]') : moderate, event,
+            messageElement ? messages.get(messageElement.dataset.chatMessageId) : null);
     });
     menuActions.addEventListener('click', event => {
         const remove = event.target.closest('[data-chat-delete-message]');
